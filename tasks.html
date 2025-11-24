@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task Manager — My Portfolio</title>
+  <link rel="stylesheet" href="css/tasks.css" />
+</head>
+<body>
+
+  <header class="top">
+    <a href="index.html" class="back">← Back</a>
+    <h1>Interactive Task Manager</h1>
+  </header>
+
+  <main class="container">
+    <!-- Add task form -->
+    <section class="add-section" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a Task</h2>
+      <form id="task-form" novalidate>
+        <div class="row">
+          <input id="task-title" name="title" type="text" placeholder="Task title" required />
+          <input id="task-due" name="due" type="date" />
+          <button type="submit" class="btn">Add</button>
+        </div>
+        <div class="error" id="form-error" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <!-- Filter + summary -->
+    <section class="controls">
+      <div id="summary">0 tasks • 0 completed</div>
+      <div class="filters">
+        <button data-filter="all" class="filter active">All</button>
+        <button data-filter="active" class="filter">Active</button>
+        <button data-filter="completed" class="filter">Completed</button>
+      </div>
+    </section>
+
+    <!-- Task list -->
+    <section class="list-section" aria-labelledby="list-heading">
+      <h2 id="list-heading">Your Tasks</h2>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <script src="js/tasks.js"></script>
+</body>
+</html>
